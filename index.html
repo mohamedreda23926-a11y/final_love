@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رساله لنور عيني وحياتي</title>
+    <link rel="stylesheet" href="kubra.css">
+</head>
+<body>
+
+    <canvas id="heartCanvas"></canvas>
+
+    <audio id="bg-music" loop>
+        <source src="https://www.dropbox.com/scl/fi/u1ge5udzd87cisw9ce0a4/rAOP5P-_2Fo.mp3?rlkey=n7fw73c8my6ne3l2zwd3b9h6s&st=b966be6x&raw=1" type="audio/mpeg">
+    </audio>
+
+    <div id="login-page" class="screen">
+        <div class="login-card">
+            <h2>محمد & سلمى</h2>
+            <p class="subtitle">✨ رساله للحب الاول والاخير</p>
+            <div class="input-group">
+                <input type="text" id="pass-input" placeholder="انتي لسه هتفكري اكتبي اكتر كلمه بتحبي تسمعيها مني">
+            </div>
+            <button onclick="unlockStory()" class="login-btn">دوسي هنا يقلب كوبرا 😂</button>
+        </div>
+    </div>
+
+    <div id="story-page" class="screen hidden">
+        <div class="container">
+            <header>
+                <h1>حكايتنا ❤️</h1>
+                <p>كل لحظة معاكي هي عمر جديد بنسبالي</p>
+            </header>
+
+            <div class="main-profile-img">
+                <img src="https://i.postimg.cc/Y2xNXg99/Whats-App-Image-2026-01-30-at-2-06-03-PM.jpg" alt="Our Photo"> 
+            </div>
+
+            <div class="timer-section">
+                <h3>منذ أن بدأت القصة</h3>
+                <div id="timer">
+                    <div class="time-box"><span id="years">0</span><p>سنة</p></div>
+                    <div class="time-box"><span id="months">0</span><p>شهر</p></div>
+                    <div class="time-box"><span id="days">0</span><p>يوم</p></div>
+                    <div class="time-box"><span id="hours">0</span><p>ساعة</p></div>
+                    <div class="time-box"><span id="minutes">0</span><p>دقيقة</p></div>
+                    <div class="time-box"><span id="seconds">0</span><p>ثانية</p></div>
+                </div>
+            </div>
+
+            <div class="cards-container">
+                <div class="msg-card">🤝 وعد هفضل سندك العمر كلو</div>
+                <div class="msg-card highlight">🛡️ هكون دايماً أمانك وضحكتك</div>
+                <div class="msg-card">∞ حبنا ملوش نهاية.. وعد</div>
+                
+                <div class="final-note">
+                    <h2>ملكة قلبي ونور عيني.. ❤️</h2>
+                  <p>عايز اقولك انك كل حياتي حرفيا❤️</p>
+                    <p>بجد عايز ابق معاكي اوي❤️</p>
+                    <p>بحبك يا سلومتي.. وهفضل احبك العمر كلو❤️</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="kubra1.js"></script>
+</body>
+</html>
